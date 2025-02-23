@@ -1,0 +1,87 @@
+﻿@model IEnumerable<Our_Strategy>
+@{
+    ViewData["Title"] = "Index";
+}
+
+<div class="container-xxl flex-grow-1 container-p-y">
+    <h4 class="fw-bold py-3 mb-4"><span class="text-muted fw-light">OurStrategy </span></h4>
+    <!-- Basic Bootstrap Table -->
+    <div>
+        <a class="btn btn-danger" asp-controller="Ourstrategy" asp-action="Addnewserves"> Add NEW Item</a>
+
+        <a class="btn btn-warning" asp-controller="Mstar" asp-action="Index"> Go To Back</a>
+    </div>
+
+    <div class="card">
+        <h5 class="card-header">our Services</h5>
+        <div class="table-responsive text-nowrap ">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>image</th>
+                        <th>العنوان بل عربية</th>
+                        <th>name of ourStrategy EN</th>
+                        <th>content englesh</th>
+                        <th>المحتوي بل عربية</th>
+                    </tr>
+                </thead>
+                <tbody class="table-border-bottom-0">
+                    @foreach (var item in Model)
+                    {
+
+                        <tr>
+                            <td>
+
+                                <img src="~/files/image/@item.image" alt="OurStrategy Image" style=" width: 60px; height: 50px;">
+                            </td>
+                            <td>@item.Address_Ar</td>
+
+
+                            <td>@item.Address_EN</td>
+
+                            <td>
+                                @item.subject_EN
+                            </td>
+                            <td>@item.subject_Ar</td>
+
+
+                            <td>
+                                @*<div class="dropdown">
+                            <button type="button" class="btn p-0 dropdown-toggle hide-arrow" data-bs-toggle="dropdown">
+                            <i class="bx bx-dots-vertical-rounded"></i>
+                            </button>
+                            <div class="dropdown-menu">
+
+                            </div>
+                            </div>*@
+                                <a class="btn btn-warning" asp-controller="Ourstrategy" asp-action="Edit" asp-route-id=@item.Id><i class="bx bx-edit-alt me-1" style=" width: 10px; height: 10px;"></i> Edit</a>
+
+                                @*<a class="btn btn-danger" asp-controller="Services" asp-action="Index" asp-route-id=@item.Id data-method="post"><i class="bx bx-trash me-1"></i> Delete</a>*@
+
+                                <form asp-action="Delete" asp-controller="Ourstrategy" method="post">
+                                    <input type="hidden" name="Id" value="@item.Id" />
+                                    <button type="submit" class="btn btn-danger">Delete</button>
+                                </form>
+                            </td>
+                        </tr>
+
+                    }
+
+                </tbody>
+            </table>
+     
+           
+
+
+        </div>
+
+    </div>
+
+
+</div>
+
+@section all_lib {
+    <partial name="_ValidationScriptsPartial" />
+
+}
+

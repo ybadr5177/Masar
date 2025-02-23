@@ -1,4 +1,7 @@
-﻿using Masar1.Models;
+﻿using DAL.entiti;
+using DAL.IGenericRepository;
+
+using Masar1.Models;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Logging;
 using System;
@@ -12,24 +15,30 @@ namespace Masar1.Controllers
     public class HomeController : Controller
     {
         private readonly ILogger<HomeController> _logger;
+        private readonly IUnitOfWork _unitOfWork;
 
-        public HomeController(ILogger<HomeController> logger)
+        public HomeController(ILogger<HomeController> logger 
+            ,IUnitOfWork   unitOfWork)
         {
             _logger = logger;
+            _unitOfWork = unitOfWork;
+            
         }
 
-        public IActionResult Index()
+        public async Task< IActionResult> Index()
         {
-            return View();
+            var data = await _unitOfWork.Repository<Services>().GetByIdAsync(1);
+            return View(data);
         }
 
         public IActionResult Aboutus()
         {
             return View();
         }
-        public IActionResult Services()
+        public  async Task< IActionResult> Services()
         {
-            return View();
+            var data=await _unitOfWork.Repository<Services>().GetByIdAsync(1);
+            return View(data);
         }
 
         public IActionResult Service_Details()
@@ -52,6 +61,19 @@ namespace Masar1.Controllers
         {
             return View();
         }
+        //[HttpGet]
+        //public async Task<IActionResult> MasterButtoms()
+        //{
+        //    var data = await _unitOfWork.Repository<layoutmastar>().GetByIdAsync(1);
+        //    if (data == null)
+        //    {
+        //        return BadRequest(new ApiResponse(404));
+        //    }
+
+        //    return PartialView("_mastarButtonsPartialView", data);
+
+
+        //}
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
         public IActionResult Error()

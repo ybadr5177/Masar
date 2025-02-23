@@ -1,0 +1,61 @@
+﻿@model Home_Badeg
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<hr class="my-0" />
+<div class="card-body">
+    <form asp-controller="HomeBadeg" asp-action="Edit" id="formAccountSettings" method="POST">
+        <div class="row">
+
+            <div class="mb-3 col-md-6">
+                <label for="Address_Ar" class="form-label">العنوان بل عربية</label>
+                <input class="form-control" type="text" name="Address_Ar" id="Address_Ar" value=@Model.Address_Ar />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Service_Address_EN" class="form-label">Address_EN</label>
+                <input class="form-control"
+                       type="text"
+                       id="Address_EN"
+                       name="Address_EN"
+                       value=@Model.Address_EN
+                       autofocus />
+            </div>
+        
+            <div class="mb-3 col-md-6">
+                <label for="subject_Ar" class="form-label">المحتوي بلغة العربية</label>
+                <input class="form-control" type="text" name="subject_Ar" id="subject_Ar" value=@Model.subject_Ar />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="subject_EN" class="form-label">Service Content EN</label>
+                <input class="form-control" type="text" name="subject_EN" id="subject_EN" value=@Model.subject_En />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="EndText_Ar" class="form-label">المحتوي في نهاية الكلام</label>
+                <input class="form-control" type="text" name="EndText_Ar" id="EndText_Ar" value=@Model.EndText_Ar />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="EndText_EN" class="form-label">last Text EN</label>
+                <input class="form-control" type="text" name="EndText_EN" id="EndText_EN" value=@Model.EndText_EN />
+            </div>
+
+            <div class="mb-3 col-md-6">
+                <label for="Video" class="form-label">Video link </label>
+                <input class="form-control" type="text" name="Video" id="Video" value=@Model.Video />
+            </div>
+
+        </div>
+        <div class="mt-2">
+            <button type="submit" class="btn btn-primary me-2">Save changes</button>
+            <button type="reset" class="btn btn-outline-secondary" asp-controller="HomeBadeg" asp-action="index">Cancel</button>
+        </div>
+    </form>
+</div>
+<!-- /Account -->
+<!-- Main JS -->
+@section all_lib {
+    <partial name="_ValidationScriptsPartial" />
+
+}
+
+

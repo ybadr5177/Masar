@@ -1,0 +1,67 @@
+﻿@model IEnumerable<Our_Strategy>
+<div class="container">
+    <div class="swiper expert__slider">
+        <div class="swiper-wrapper">
+            @foreach (var item in Model)
+            {
+                <div class="swiper-slide">
+                    <div class="expert__item wow clip-a-z">
+                        <div class="expert__icon">
+                            <img src="http://localhost:5002/files/image/@item.image" alt="image not found " style="width: 50px; height: 70px;">
+                        </div>
+
+                        <div class="expert__text">
+                            <h6 class="font-weight-600"><a href="#">@item.Address_EN</a></h6>
+                            <p>@item.subject_EN</p>
+
+
+                        </div>
+                    </div>
+                </div>
+            }
+            <div class="swiper-slide">
+                <div class="expert__item wow clip-a-z">
+                    <div class="expert__icon">
+                        <img src="~/imgs/what-we-do-2/icon-1.png" alt="image not found">
+                    </div>
+
+                    <div class="expert__text">
+                        <h6 class="font-weight-600"><a href="#">General Contracting</a></h6>
+                        <p>Quis blandit turpis cursus in hac habitasse platea dictumst quisque. Vivamus at augue sit amet justo eget arcu dictum varius duis.</p>
+
+
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="expert__item wow clip-a-z">
+                    <div class="expert__icon">
+                        <img src="~/imgs/what-we-do-2/icon-2.png" alt="image not found">
+                    </div>
+
+                    <div class="expert__text">
+                        <h6 class="font-weight-600"><a href="#">Machine Design</a></h6>
+                        <p>Quis blandit turpis cursus in hac habitasse platea dictumst quisque. Vivamus at augue sit amet justo eget arcu dictum varius duis.</p>
+
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-slide">
+                <div class="expert__item wow clip-a-z">
+                    <div class="expert__icon">
+                        <img src="~/imgs/what-we-do-2/icon-3.png" alt="image not found">
+                    </div>
+
+                    <div class="expert__text">
+                        <h6 class="font-weight-600"><a href="#">Project Planing</a></h6>
+                        <p>Quis blandit turpis cursus in hac habitasse platea dictumst quisque. Vivamus at augue sit amet justo eget arcu dictum varius duis.</p>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="expert__slider-dot mt-60  mt-xs-40"></div>
+
+    </div>
+</div>

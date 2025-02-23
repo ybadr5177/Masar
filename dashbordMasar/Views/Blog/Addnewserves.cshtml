@@ -1,0 +1,51 @@
+﻿@model BlogViewModel
+@{
+    ViewData["Title"] = "Addnewserves";
+}
+
+<hr class="my-0" />
+<div class="card-body">
+    <form asp-controller="Blog" asp-action="Addnewserves" id="formAccountSettings" method="POST" enctype="multipart/form-data">
+        <div class="row">
+            <div class="mb-3 col-md-6">
+                <label for="Address_EN" class="form-label">Address_EN</label>
+                <input class="form-control"
+                       type="text"
+                       id="Address_EN"
+                       name="Address_EN"
+                       @* value=@Model.Service_Address_EN*@
+                       autofocus />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Address_Ar" class="form-label">Service_Address_Ar</label>
+                <input class="form-control" type="text" name="Address_Ar" id="Address_Ar" @*value=@Model.Service_Address_Ar*@ />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="subject_Ar" class="form-label">المحتوي بلغة العربية</label>
+                <input class="form-control" type="text" name="subject_Ar" id="subject_Ar" @*value="@Model.Service_content_Ar"*@ />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="subject_EN" class="form-label">Service Content EN</label>
+                <input class="form-control" type="text" name="subject_EN" id="subject_EN" @*value=@Model.Service_content_EN*@ />
+            </div>
+
+            <div class="mb-3 col-md-6">
+                <label for="image" class="form-label">image </label>
+                <input class="form-control" type="file" name="image" id="image" @*value=@Model.imageName*@ />
+            </div>
+
+        </div>
+        <div class="mt-2">
+            <button type="submit" class="btn btn-primary me-2">Save changes</button>
+            <button type="reset" class="btn btn-outline-secondary" asp-controller="Blog" asp-action="index">Cancel</button>
+        </div>
+    </form>
+</div>
+<!-- /Account -->
+<!-- Main JS -->
+@section all_lib {
+    <partial name="_ValidationScriptsPartial" />
+
+}
+
+

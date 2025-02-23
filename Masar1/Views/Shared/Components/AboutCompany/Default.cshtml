@@ -1,0 +1,99 @@
+﻿@model About_Company
+<div class="container">
+    <div class="row">
+        <div class="col-lg-6">
+            <div class="about-company__media">
+                <div class="about-company__shape-left rr-upDown">
+                    <img src="~/imgs/about-company/shape.png" alt="image not found">
+                </div>
+                <div class="about-company__shape-top rr-zooming">
+                    <img src="~/imgs/about-company/circle.png" alt="image not found">
+                </div>
+                <div class="about-company__thumb-1 wow clip-a-z">
+                    <img src="http://localhost:5002/files/image/@Model.imageName_1" alt="image not found">
+                </div>
+                <div class="about-company__thumb-2 wow clip-a-z">
+                    <img src="http://localhost:5002/files/image/@Model.imageName_2" alt="image not found">
+                </div>
+
+                <div class="about-company__customer">
+                    <h2><span class="odometer" data-count="70">0</span>%</h2>
+                    <h6 class="d-block">Happy  <br> Customer</h6>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-6">
+            <div class="about-company__content">
+
+                <div class="section__title-wrapper mb-50 mb-xs-35">
+                    <span class="section__subtitle ">About Company</span>
+                    <h2 class="section__title mb-25">
+                        @Model.Address_EN
+                    </h2>
+                    <p class="mb-0">@Model.description_EN</p>
+                </div>
+
+                <div class="about-company__wrapper">
+                    <div class="about-company__box">
+                        <div class="circle">
+                            <div class="logo">
+                                <img src="http://localhost:5002/files/image/@Model.logo" alt="image not found">
+                            </div>
+                            <div class="circle-text">
+                                <p>
+                                    @Model.Logo_title_EN
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <ul>
+                        <li>
+                            <span>
+                                <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            @Model.Security_EN_1
+                        </li>
+                        <li>
+                            <span>
+                                <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            @Model.Security_EN_2
+                        </li>
+                        <li>
+                            <span>
+                                <svg width="14" height="10" viewBox="0 0 14 10" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            @Model.Security_EN_3
+                        </li>
+                    </ul>
+                </div>
+
+                <a asp-action="Aboutus" class="rr-btn">
+                    <span class="btn-wrap">
+                        <span class="text-one">
+                            Read More
+                            <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 6.5H11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M6 1.5L11 6.5L6 11.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                        <span class="text-two">
+                            Read More
+                            <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1 6.5H11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                <path d="M6 1.5L11 6.5L6 11.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </span>
+                    </span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

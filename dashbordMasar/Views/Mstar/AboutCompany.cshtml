@@ -1,0 +1,94 @@
+﻿@model AboutCompanyViewMobel
+@{
+    ViewData["Title"] = "AboutCompany";
+}
+
+<hr class="my-0" />
+<div class="card-body">
+    <form asp-action="AboutCompany" id="formAccountSettings" method="POST" enctype="multipart/form-data">
+        <div class="row">
+            <input type="hidden" name="id" value="1" />
+            <div class="mb-3 col-md-6">
+                <label for="Address_EN" class="form-label"> Site Name in English</label>
+                <input class="form-control"
+                       type="text"
+                       id="Address_EN"
+                       name="Address_EN"
+                       value=@Model?.Address_EN
+                       autofocus />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Address_Ar" class="form-label" style="text-align:right; display: block;"> اسم الموقع بلغة العربية </label>
+                <input class="form-control" type="text" name="Address_Ar" id="Address_Ar" value=@Model?.Address_Ar />
+            </div>
+
+
+
+            <div class="mb-3 col-md-6">
+                <label for="Logo_title_EN" class="form-label"> logo Title</label>
+                <input class="form-control" type="text" name="Logo_title_EN" id="Logo_title_EN" value=@Model?.Logo_title_EN />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Logo_title_Ar" class="form-label" style="text-align:right; display: block;">اسم اللوجو بل عربي</label>
+                <input class="form-control" type="text" name="Logo_title_Ar" id="Logo_title_Ar" value=@Model?.Logo_title_Ar />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="description_EN" class="form-label"> description EN</label>
+                <input type="text" class="form-control" id="description_EN" name="description_EN" value=@Model?.description_EN />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="description_Ar" class="form-label" style="text-align:right; display: block;">  المحتوي بلغة العربية </label>
+                <input class="form-control" type="text" name="description_Ar" id="description_Ar" value=@Model?.description_Ar />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Security_EN_1" class="form-label"> Security_EN_1    </label>
+                <input class="form-control" type="text" name="Security_EN_1" id="Security_EN_1" value=@Model?.Security_EN_1 />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Security_Ar_1" class="form-label" style="text-align:right; display: block;">  الخيار الاول </label>
+                <input class="form-control" type="text" name="Security_Ar_1" id="Security_Ar_1" value=@Model?.Security_Ar_1 />
+            </div>
+          
+            <div class="mb-3 col-md-6">
+                <label for="Security_EN_2" class="form-label"> Security_EN_2 </label>
+                <input class="form-control" type="text" name="Security_EN_2" id="Security_EN_2" value=@Model?.Security_EN_2 />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Security_Ar_2" class="form-label" style="text-align:right; display: block;"> الخيار الثاني </label>
+                <input class="form-control" type="text" name="Security_Ar_2" id="Security_Ar_2" value=@Model?.Security_Ar_2 />
+            </div>
+            
+            <div class="mb-3 col-md-6">
+                <label for="Security_EN_3" class="form-label"> Security_EN_3 </label>
+                <input class="form-control" type="text" name="Security_EN_3" id="Security_EN_3" value=@Model?.Security_EN_3 />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Security_Ar_3" class="form-label" style="text-align:right; display: block;"> الخيار الثالث </label>
+                <input class="form-control" type="text" name="Security_Ar_3" id="Security_Ar_3" value=@Model?.Security_Ar_3 />
+            </div>
+            
+            <div class="mb-3 col-md-6">
+                <label for="image_1" class="form-label"> imageName_1 </label>
+                <input class="form-control" type="file" name="image_1" id="image_1" value=@Model?.image_1 />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="image_2" class="form-label"> imageName_2 </label>
+                <input class="form-control" type="file" name="image_2" id="image_2" value=@Model?.image_2 />
+            </div><div class="mb-3 col-md-6">
+                <label for="logoName" class="form-label"> logo </label>
+                <input class="form-control" type="file" name="logoName" id="logoName" value=@Model?.logoName />
+            </div>
+
+
+        </div>
+        <div class="mt-2">
+            <button type="submit" class="btn btn-primary me-2">Save changes</button>
+            <button type="submit" class="btn btn-outline-secondary">Cancel</button>
+        </div>
+    </form>
+</div>
+<!-- /Account -->
+@section all_lib {
+    <partial name="_ValidationScriptsPartial" />
+
+}
