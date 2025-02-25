@@ -1,0 +1,11 @@
+{
+  "name": "dashbordMasar",
+  "version": "1.0.0",
+  "scripts": {
+    "build-sass": "sass wwwroot/sass/styles.scss wwwroot/css/styles.css --watch"
+  },
+  "dependencies": {
+    "sass": "^1.64.0"
+  }
+}
+

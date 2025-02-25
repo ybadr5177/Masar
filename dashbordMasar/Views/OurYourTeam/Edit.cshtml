@@ -1,0 +1,59 @@
+﻿@model OurYourTeamViewModel
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<hr class="my-0" />
+<div class="card-body">
+    <form asp-controller="OurYourTeam" asp-action="Edit" id="formAccountSettings" method="POST" enctype="multipart/form-data">
+        <div class="row">
+            <div class="mb-3 col-md-6">
+                <label for="NameOfpepol" class="form-label">Name Of Pepol</label>
+                <input class="form-control"
+                       type="text"
+                       id="NameOfpepol"
+                       name="NameOfpepol"
+                       value=@Model?.NameOfpepol
+                       autofocus />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="Job_title" class="form-label">Job title</label>
+                <input class="form-control" type="text" name="Job_title" id="Job_title" value=@Model?.Job_title />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="fac" class="form-label">facebook</label>
+                <input class="form-control" type="text" name="fac" id="fac" value=@Model?.fac />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="insta" class="form-label">instagram</label>
+                <input class="form-control" type="text" name="insta" id="insta" value=@Model?.insta />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="twetr" class="form-label">X</label>
+                <input class="form-control" type="text" name="twetr" id="twetr" value=@Model?.twetr />
+            </div>
+            <div class="mb-3 col-md-6">
+                <label for="linkedinv" class="form-label">linkedin</label>
+                <input class="form-control" type="text" name="linkedin" id="linkedin" value=@Model?.linkedin />
+            </div>
+
+            <div class="mb-3 col-md-6">
+                <label for="imageName" class="form-label">image </label>
+                <input class="form-control" type="file" name="imageName" id="imageName" value=@Model?.imageName />
+            </div>
+
+        </div>
+        <div class="mt-2">
+            <button type="submit" class="btn btn-primary me-2">Save changes</button>
+            <button type="submit" class="btn btn-outline-secondary" asp-controller="OurYourTeam" asp-action="index">Cancel</button>
+        </div>
+    </form>
+</div>
+<!-- /Account -->
+<!-- Main JS -->
+@section all_lib {
+    <partial name="_ValidationScriptsPartial" />
+
+}
+
+

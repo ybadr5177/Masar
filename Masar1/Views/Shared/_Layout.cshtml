@@ -1,0 +1,209 @@
+﻿@*@model layoutmastar*@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title> Masar1</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+    
+        <meta charset="utf-8">
+        <meta http-equiv="x-ua-compatible" content="ie=edge">
+        <title>Masar</title>
+        <meta name="description" content="Masar">
+        <meta name="author" content="ranaahmead">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!-- Place favicon.ico in the root directory -->
+        <link rel="shortcut icon" type="image/x-icon" href="~/imgs/logo/logo.png">
+        <!-- CSS here -->
+        <link rel="stylesheet" href="~/css/vendor/bootstrap.min.css">
+        <link rel="stylesheet" href="~/css/vendor/animate.min.css">
+        <link rel="stylesheet" href="~/css/plugins/swiper.min.css">
+        <link rel="stylesheet" href="~/css/vendor/magnific-popup.css">
+        <link rel="stylesheet" href="~/css/vendor/fontawesome-pro.css">
+        <link rel="stylesheet" href="~/css/vendor/spacing.css">
+        <link rel="stylesheet" href="~/css/plugins/odometer-theme-default.css">
+        <link rel="stylesheet" href="~/css/plugins/carouselTicker.css">
+        <link rel="stylesheet" href="~/css/main.css">
+   
+
+</head>
+<body class ="body-1">
+    <header>
+        
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer>
+        <section class="footer-2__area-common footer-2-bg overflow-hidden">
+            <div class="container">
+                <div class="footer-2__top">
+                    <div class="row align-items-center">
+                        <div class="col-lg-6 text-lg-start text-center rr-mb-40-md">
+                            <div class="footer-2-cta__content-text">
+                                <h2 class="footer-2-cta__content-title color-white">Start A New Project With Us.</h2>
+                            </div>
+                        </div>
+                        <div class="col-lg-6 text-lg-end text-center">
+                            <div class="footer-2__widget-btn">
+                                <a asp-action="Blog_Details" class="rr-btn">
+                                    <span class="btn-wrap">
+                                        <span class="text-one">
+                                            Read More
+                                            <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5H11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                                <path d="M6 1.5L11 6.5L6 11.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                        <span class="text-two">
+                                            Read More
+                                            <svg width="12" height="13" viewBox="0 0 12 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M1 6.5H11" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                                <path d="M6 1.5L11 6.5L6 11.5" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                                            </svg>
+                                        </span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-2__main-wrapper footer-2__bottom-border">
+                <div class="container">
+                    <!-- <div class="footer-2__left-shape">
+                        <img src="./assets/imgs/footer-2/left-shape.png" alt="image not found">
+                    </div>
+                    <div class="footer-2__right-shape">
+                        <img src="./assets/imgs/footer-2/right-shape.png" alt="image not found">
+                    </div> -->
+                    <div class="row mb-minus-50">
+                        <div class="col-lg-4 col-12">
+                            <div class="footer-2__widget footer-2__widget-item-1">
+                                <div class="footer-2__logo mb-15">
+                                    <a asp-action="index">
+                                        <img class="img-fluid" src="~/imgs/logo/logo-white.png" alt="logo not found">
+                                    </a>
+                                </div>
+
+                                <div class="footer-2__content mb-30 mb-xs-35">
+                                    <p class="mb-0">Leo site ultrices donec a volutpat penatibus mind suscipit faucibus and duis pharetra name sociosqu phasellus nunce accumsan</p>
+                                </div>
+
+                                <div class="footer-2__widget-subscribe ">
+                                    <input type="email" placeholder="Enter Email">
+                                    <button type="submit" class="rr-btn">
+                                        <span class="btn-wrap">
+                                            <span class="text-one">
+                                                Subscribe Now
+                                            </span>
+                                            <span class="text-two">
+                                                Subscribe Now
+                                            </span>
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" col-sm-4 col-lg-2 col-12">
+                            <div class="footer-2__widget footer-2__widget-item-2">
+                                <div class="footer-2__widget-title">
+                                    <h6>Company</h6>
+                                </div>
+                                <div class="footer-2__company">
+                                    <ul>
+                                        <li><a asp-action="index">Home</a></li>
+                                        <li><a asp-action="Aboutus">About Us</a></li>
+                                        <li><a asp-action="Services">Services</a></li>
+                                        <li><a asp-action="Blog_Grid">Blog</a></li>
+                                        <li><a asp-action="Contact_us">Contact</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class=" col-sm-4 col-lg-3 col-12">
+                            <div class="footer-2__widget footer-2__widget-item-3">
+                                <div class="footer-2__widget-title">
+                                    <h6>Resources</h6>
+                                </div>
+
+                                <ul class="footer-2__resources">
+                                    <li><a href="#">Stable Diffusion</a></li>
+                                    <li><a href="#">Buy Credits</a></li>
+                                    <li><a href="#">Name</a></li>
+                                    <li><a href="#">Generator</a></li>
+                                    <li><a href="#">NFT Generator</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class=" col-sm-4 col-lg-3 col-12">
+                            <div class="footer-2__widget footer-2__widget-item-4">
+                                <div class="footer-2__widget-title">
+                                    <h6>Instagram</h6>
+                                </div>
+
+                                <div class="footer-2__gallery">
+                                    <a target="_blank" href="https://www.instagram.com/">
+                                        <img src="~/imgs/footer-2/instagram-1.png" alt="image not found">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+
+                                    <a target="_blank" href="https://www.instagram.com/">
+                                        <img src="~/imgs/footer-2/instagram-2.png" alt="image not found">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a target="_blank" href="https://www.instagram.com/">
+                                        <img src="~/imgs/footer-2/instagram-3.png" alt="image not found">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                    <a target="_blank" href="https://www.instagram.com/">
+                                        <img src="~/imgs/footer-2/instagram-4.png" alt="image not found">
+                                        <i class="fa-brands fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-2__bottom">
+                <div class="container">
+                    <div class="footer-2__bottom-wrapper">
+                        <div class="footer-2__copyright text-lg-start text-center">
+                            <p class="mb-0">Copyright © 2024 by  <a asp-action="index">RRDevs.</a> All Rights Reserved.</p>
+                        </div>
+
+                        <div class="footer-2__social">
+                            <a href="#0"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#0"><i class="fab fa-snapchat-ghost"></i></a>
+                            <a href="#0"><i class="fab fa-tiktok"></i></a>
+                            <a href="#0"><i class="fa-brands fa-linkedin-in"></i></a>
+                        </div>
+
+                        <div class="footer-2__copyright-menu  last_no_bullet">
+                            <ul>
+                                <li><a asp-action="Aboutus">Privacy & Policy </a></li>
+                                <li><a asp-action="Aboutus">Careers</a></li>
+                                <li><a asp-action="Contact_us">Media centre</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+    <!-- Footer-2 area end -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("all_js", required: false)
+</body>
+</html>

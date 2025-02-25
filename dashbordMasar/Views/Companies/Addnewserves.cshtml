@@ -1,0 +1,22 @@
+﻿@model Companies
+@{
+    ViewData["Title"] = "Addnewserves";
+}
+
+<hr class="my-0" />
+<div class="card-body">
+    <form asp-controller="Companies" asp-action="Addnewserves" id="formAccountSettings" method="POST" enctype="multipart/form-data">
+        <div class="row">
+            <div class="mb-3 col-md-6">
+                <label for="imageNames" class="form-label">image </label>
+                <input class="form-control" type="file" name="imageNames" id="imageNames" />
+            </div>
+
+        </div>
+        <div class="mt-2">
+            <button type="submit" class="btn btn-primary me-2">Save changes</button>
+            <button type="submit" class="btn btn-outline-secondary" asp-controller="Companies" asp-action="index">Cancel</button>
+        </div>
+    </form>
+</div>
+
