@@ -10,10 +10,10 @@
                     <img src="~/imgs/about-company/circle.png" alt="image not found">
                 </div>
                 <div class="about-company__thumb-1 wow clip-a-z">
-                    <img src="http://localhost:5002/files/image/@Model.imageName_1" alt="image not found">
+                    <img src="https://masardashbord.runasp.net/files/image/@Model.imageName_1" alt="image not found">
                 </div>
                 <div class="about-company__thumb-2 wow clip-a-z">
-                    <img src="http://localhost:5002/files/image/@Model.imageName_2" alt="image not found">
+                    <img src="https://masardashbord.runasp.net/files/image/@Model.imageName_2" alt="image not found">
                 </div>
 
                 <div class="about-company__customer">
@@ -28,20 +28,20 @@
                 <div class="section__title-wrapper mb-50 mb-xs-35">
                     <span class="section__subtitle ">About Company</span>
                     <h2 class="section__title mb-25">
-                        @Model.Address_EN
+                        @Model?.Address_EN
                     </h2>
-                    <p class="mb-0">@Model.description_EN</p>
+                    <p class="mb-0">@Model?.description_EN</p>
                 </div>
 
                 <div class="about-company__wrapper">
                     <div class="about-company__box">
                         <div class="circle">
                             <div class="logo">
-                                <img src="http://localhost:5002/files/image/@Model.logo" alt="image not found">
+                                <img src="https://masardashbord.runasp.net/files/image/@Model.logo" alt="image not found">
                             </div>
                             <div class="circle-text">
                                 <p>
-                                    @Model.Logo_title_EN
+                                    @Model?.Logo_title_EN
                                 </p>
                             </div>
                         </div>
@@ -54,7 +54,7 @@
                                     <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
-                            @Model.Security_EN_1
+                            @Model?.Security_EN_1
                         </li>
                         <li>
                             <span>
@@ -62,7 +62,7 @@
                                     <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
-                            @Model.Security_EN_2
+                            @Model?.Security_EN_2
                         </li>
                         <li>
                             <span>
@@ -70,7 +70,7 @@
                                     <path d="M13 1L4.75 9L1 5.36364" stroke="#906E50" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
                                 </svg>
                             </span>
-                            @Model.Security_EN_3
+                            @Model?.Security_EN_3
                         </li>
                     </ul>
                 </div>

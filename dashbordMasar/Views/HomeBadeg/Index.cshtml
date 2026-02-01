@@ -33,21 +33,21 @@
 
                         <tr>
                           
-                            <td>@item.Address_Ar</td>
+                            <td>@item?.Address_Ar</td>
 
 
-                            <td>@item.Address_EN</td>
+                            <td>@item?.Address_EN</td>
 
                             <td>
-                                @item.subject_Ar
+                                @item?.subject_Ar
                             </td>
-                            <td>@item.subject_En</td>
+                            <td>@item?.subject_En</td>
 
-                             <td>@item.EndText_Ar</td>
+                             <td>@item?.EndText_Ar</td>
 
-                            <td>@item.EndText_EN</td>
+                            <td>@item?.EndText_EN</td>
 
-                            <td>@item.Video</td>
+                            <td>@item?.Video</td>
 
 
                             <td>
@@ -64,7 +64,7 @@
                                 @*<a class="btn btn-danger" asp-controller="Services" asp-action="Index" asp-route-id=@item.Id data-method="post"><i class="bx bx-trash me-1"></i> Delete</a>*@
 
                                 <form asp-action="Delete" asp-controller="HomeBadeg" method="post">
-                                    <input type="hidden" name="Id" value="@item.Id" />
+                                    <input type="hidden" name="Id" value="@item?.Id" />
                                     <button type="submit" class="btn btn-danger">Delete</button>
                                 </form>
                             </td>
